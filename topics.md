@@ -196,6 +196,7 @@
 - [ruby](#ruby)
 - [rust](#rust)
 - [scala](#scala)
+- [science](#science)
 - [security](#security)
 - [security-tools](#security-tools)
 - [self-hosted](#self-hosted)
@@ -2197,6 +2198,10 @@
 ## scala 
 
 - [mrdimosthenis/creative-scala](https://github.com/mrdimosthenis/creative-scala) - Translation of "Creative Scala" to Greek
+
+## science 
+
+- [Scifabric/pybossa](https://github.com/Scifabric/pybossa) - PYBOSSA is the ultimate crowdsourcing framework (aka microtasking) to analyze or enrich data that can't be processed by machines alone.
 
 ## security 
 
