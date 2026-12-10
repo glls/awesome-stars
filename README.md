@@ -117,7 +117,6 @@
 - [AltraMayor/f3](https://github.com/AltraMayor/f3) - F3 - Fight Flash Fraud
 - [mpc-hc/mpc-hc](https://github.com/mpc-hc/mpc-hc) - MPC-HC's main repository.  For support use our Trac: https://trac.mpc-hc.org/
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) - Mirror of https://git.ffmpeg.org/ffmpeg.git
-- [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) - GameStream client for Android
 - [dghost/quake2vr](https://github.com/dghost/quake2vr) - Quake II for Oculus Rift
 - [contiki-os/contiki](https://github.com/contiki-os/contiki) - The official git repository for Contiki, the open source OS for the Internet of Things
 
@@ -371,6 +370,7 @@
 - [watabou/pixel-dungeon](https://github.com/watabou/pixel-dungeon) - Traditional roguelike game with pixel-art graphics and simple interface
 - [sergstetsuk/CosyDVR](https://github.com/sergstetsuk/CosyDVR) - android open source auto DVR
 - [INsReady/DrupalCloud](https://github.com/INsReady/DrupalCloud) - DrupalCloud is a library for native Android applications to communicate with Drupal web services.
+- [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android) - GameStream client for Android
 - [roboguice/roboguice](https://github.com/roboguice/roboguice) - Google Guice on Android, version 3.0 [RETIRED]
 - [JakeWharton/ActionBarSherlock](https://github.com/JakeWharton/ActionBarSherlock) - [DEPRECATED] Action bar implementation which uses the native action bar on Android 4.0+ and a custom implementation on pre-4.0 through a single API and theme.
 - [iPaulPro/aFileChooser](https://github.com/iPaulPro/aFileChooser) - [DEPRECATED] Android library that provides a file explorer to let users select files on external storage.
