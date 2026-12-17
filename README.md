@@ -270,7 +270,7 @@
 
 ## Fortran 
 
-- [KUL-RSDA/AquaCrop](https://github.com/KUL-RSDA/AquaCrop) - AquaCrop source code endorsed by FAO
+- [KUL-RSDA/AquaCrop](https://github.com/KUL-RSDA/AquaCrop) - Source code of AquaCrop, the crop water productivity model.  FAO releases are built on this code.
 
 ## GDScript 
 
