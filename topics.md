@@ -1692,7 +1692,7 @@
 - [newren/git-filter-repo](https://github.com/newren/git-filter-repo) - Quickly rewrite git repository history (filter-branch replacement)
 - [aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit) - :mag: ScanCode detects licenses, copyrights, dependencies by "scanning code" ... to discover and inventory open source and third-party packages used in your code. Sponsored by NLnet, the Google Summer
 - [wg/wrk](https://github.com/wg/wrk) - Modern HTTP benchmarking tool
-- [KUL-RSDA/AquaCrop](https://github.com/KUL-RSDA/AquaCrop) - AquaCrop source code endorsed by FAO
+- [KUL-RSDA/AquaCrop](https://github.com/KUL-RSDA/AquaCrop) - Source code of AquaCrop, the crop water productivity model.  FAO releases are built on this code.
 - [Tsam88/gym-app](https://github.com/Tsam88/gym-app) - 
 - [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) - Double Commander is a free cross platform open source file manager with two panels side by side.
 - [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) - Move and resize windows on macOS with keyboard shortcuts and snap areas
