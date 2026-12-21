@@ -1680,7 +1680,7 @@
 - [Vagelis-Prokopiou/yt](https://github.com/Vagelis-Prokopiou/yt) - YouTube code
 - [kusma/amiga-dev](https://github.com/kusma/amiga-dev) - Amiga development environment (VBCC+VASM+VLINK)
 - [geopaparazzi/geopaparazzi](https://github.com/geopaparazzi/geopaparazzi) - Because not all paparazzis are evil!
-- [damieng-zx/DiskImageManager](https://github.com/damieng-zx/DiskImageManager) - Visual tool for .dsk Spectrum/Amstrad/Einstein images
+- [damieng-zx/DiskImageManager](https://github.com/damieng-zx/DiskImageManager) - Graphical tool for Spectrum/Amstrad/Einstein/SAM/MSX disk images
 - [pond3r/ggpo](https://github.com/pond3r/ggpo) - Good Game, Peace Out Rollback Network SDK
 - [ahupp/python-magic](https://github.com/ahupp/python-magic) - A python wrapper for libmagic
 - [Danny02/OpenCTM](https://github.com/Danny02/OpenCTM) - OpenCTM is a file format, a software library and a tool set for compression of 3D triangle meshes. The geometry is compressed to a fraction of comparable file formats (3DS, STL, COLLADA...), and the f
